@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>McCune Auto Repair — Youngwood, PA | Unofficial Concept Preview</title>
+  <meta name="description" content="Unofficial mobile-first website concept preview for McCune Auto Repair, 109 E Hillis St, Youngwood, PA. European, Audi, VW, BMW & domestic auto repair and PA State Inspection since 1970." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --shop-bg: #F4F6F9;
+      --shop-deep: #E8EDF3;
+      --surface: #FFFFFF;
+      --navy: #101A28;
+      --navy-mid: #1A283D;
+      --steel: #1E5AA8;
+      --steel-dark: #154586;
+      --amber: #D97706;
+      --amber-bright: #F59E0B;
+      --amber-soft: #FEF3C7;
+      --ink: #141D29;
+      --ink-soft: #475569;
+      --ink-muted: #64748B;
+      --line: rgba(16, 26, 40, 0.11);
+      --line-dark: rgba(255, 255, 255, 0.13);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --shadow-sm: 0 2px 10px rgba(16, 26, 40, 0.05);
+      --shadow-md: 0 14px 32px rgba(16, 26, 40, 0.10);
+      --font-display: 'Barlow Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: var(--shop-bg);
+      line-height: 1.56;
+      padding-bottom: 84px;
+    }
+
+    p, li {
+      text-wrap: pretty;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Honesty Doctrine Banner */
+    .preview-ribbon {
+      background: #0B121D;
+      color: #E2E8F0;
+      border-bottom: 2px solid var(--amber-bright);
+      font-size: 0.78rem;
+      line-height: 1.38;
+    }
+
+    .preview-ribbon-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 14px;
+      padding: 9px 18px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .preview-ribbon strong {
+      color: #FBBF24;
+      font-weight: 700;
+    }
+
+    .preview-ribbon a {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 246, 249, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 62px;
+      padding: 8px 18px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--navy);
+      border: 1.5px solid rgba(245, 158, 11, 0.75);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.06;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--steel);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--steel);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 9px 12px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(30, 90, 168, 0.25);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background: var(--steel-dark);
+      transform: translateY(-1px);
+    }
+
+    .header-cta .cta-full {
+      display: none;
+    }
+
+    .header-cta .cta-short {
+      display: inline;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(245, 158, 11, 0.16), transparent 44%),
+        radial-gradient(circle at 12% 88%, rgba(30, 90, 168, 0.28), transparent 46%),
+        linear-gradient(155deg, #0D1623 0%, #152336 58%, #0E1724 100%);
+      color: #FFFFFF;
+      border-bottom: 4px solid var(--amber-bright);
+      overflow: hidden;
+    }
+
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 32px 18px 36px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hero-inner > *,
+    .split-grid > *,
+    .cards-grid > *,
+    .compare-grid > * {
+      min-width: 0;
+    }
+
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      margin-bottom: 14px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(25, 122, 75, 0.25);
+      color: #8CF0B9;
+      border: 1px solid rgba(140, 240, 185, 0.34);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .status-pill.closed {
+      background: rgba(245, 158, 11, 0.18);
+      color: #FCD34D;
+      border-color: rgba(252, 211, 77, 0.34);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #DBEAFE;
+      background: rgba(30, 90, 168, 0.32);
+      border: 1px solid rgba(147, 197, 253, 0.28);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.15rem, 8.6vw, 4rem);
+      line-height: 0.99;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #FBBF24;
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      font-size: 0.99rem;
+      color: #CBD5E1;
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(217, 119, 6, 0.34);
+    }
+
+    .btn-primary:hover {
+      background: #B45309;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.09);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stat-val {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.6rem;
+      line-height: 1;
+      color: #FBBF24;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-lbl {
+      font-size: 0.74rem;
+      color: #B4C4D8;
+      font-weight: 500;
+    }
+
+    /* Shop Info Card inside Hero */
+    .shop-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      backdrop-filter: blur(8px);
+    }
+
+    .shop-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .shop-card-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.32rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #FBBF24;
+      white-space: nowrap;
+    }
+
+    .shop-card-sub {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      white-space: nowrap;
+    }
+
+    .makes-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .make-chip {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #F1F5F9;
+    }
+
+    .visit-meta {
+      display: grid;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: #E2E8F0;
+    }
+
+    .visit-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .visit-row svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: #FBBF24;
+    }
+
+    /* Sections */
+    .section {
+      padding: 46px 0;
+    }
+
+    .section-alt {
+      background: var(--shop-deep);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--steel);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.65rem, 6vw, 2.65rem);
+      line-height: 1.05;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      margin: 0 0 24px;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      max-width: 62ch;
+    }
+
+    /* Service Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #E8F1FC;
+      color: var(--steel-dark);
+    }
+
+    .card-tag.amber {
+      background: var(--amber-soft);
+      color: #92400E;
+    }
+
+    .card h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.52rem;
+      line-height: 1.08;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+    }
+
+    /* Hours & Location */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.55rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      color: var(--navy);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .hours-row {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      align-items: center;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hours-row .day {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hours-row .time {
+      text-align: right;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .hours-row.today {
+      background: var(--amber-soft);
+      box-shadow: inset 0 0 0 1px rgba(217, 119, 6, 0.45);
+    }
+
+    .hours-row.today .day::after {
+      content: " · Today";
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #B45309;
+      text-transform: uppercase;
+    }
+
+    .hours-row.today .time {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .hours-note {
+      margin: 14px 0 0;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .info-stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .info-block {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--shop-bg);
+      border: 1px solid var(--line);
+    }
+
+    .info-label {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .social-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.87rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-light:hover {
+      border-color: var(--steel);
+      background: #F8FBFF;
+    }
+
+    /* Before & After Preview Note */
+    .compare-box {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+    }
+
+    .compare-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FBBF24;
+      margin-bottom: 6px;
+    }
+
+    .compare-box h2 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.8rem, 6vw, 2.35rem);
+      text-transform: uppercase;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .compare-box > p {
+      margin: 0 0 18px;
+      color: #CBD5E1;
+      font-size: 0.94rem;
+      max-width: 66ch;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .compare-col {
+      border-radius: 12px;
+      padding: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .compare-col.after {
+      background: rgba(25, 122, 75, 0.18);
+      border-color: rgba(140, 240, 185, 0.34);
+    }
+
+    .compare-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+      color: #FCA5A5;
+    }
+
+    .compare-col.after h3 {
+      color: #8CF0B9;
+    }
+
+    .compare-col ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 0.88rem;
+      color: #E2E8F0;
+    }
+
+    .compare-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line-dark);
+      font-size: 0.85rem;
+      color: #CBD5E1;
+    }
+
+    .compare-foot a {
+      color: #FBBF24;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 28px 0 36px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* Sticky Mobile Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 8px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(16, 26, 40, 0.97);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(251, 191, 36, 0.25);
+    }
+
+    .mobile-bar a {
+      min-height: 46px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mobile-bar .m-call {
+      background: var(--amber);
+      color: #FFFFFF;
+    }
+
+    .mobile-bar .m-map {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    @media (max-width: 360px) {
+      .container,
+      .hero-inner,
+      .preview-ribbon-inner {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+
+      .header-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+      }
+
+      .brand-name {
+        font-size: 0.88rem;
+      }
+
+      .brand-sub {
+        font-size: 0.62rem;
+      }
+
+      .header-cta {
+        padding: 7px 9px;
+        font-size: 0.74rem;
+      }
+
+      .btn {
+        font-size: 0.87rem;
+        padding: 11px 12px;
+      }
+
+      .hours-row {
+        grid-template-columns: 92px 1fr;
+        font-size: 0.84rem;
+        padding: 8px 10px;
+      }
+
+      .mobile-bar {
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+        gap: 6px;
+      }
+
+      .mobile-bar a {
+        font-size: 0.8rem;
+        padding: 0 8px;
+      }
+    }
+
+    @media (min-width: 720px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .mobile-bar {
+        display: none;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .brand-name {
+        font-size: 1.44rem;
+      }
+
+      .header-cta .cta-full {
+        display: inline;
+      }
+
+      .header-cta .cta-short {
+        display: none;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1.18fr 0.92fr;
+        align-items: center;
+        padding: 54px 18px 58px;
+        gap: 34px;
+      }
+
+      .hero-actions {
+        grid-template-columns: auto auto;
+        justify-content: start;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .split-grid,
+      .compare-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Explicit Honesty Doctrine Banner -->
+  <div class="preview-ribbon" role="note" aria-label="Unofficial concept preview notice">
+    <div class="preview-ribbon-inner">
+      <span><strong>Unofficial Concept Preview</strong> · Built by Daniel&nbsp;Lyon (Greensburg,&nbsp;PA). Not affiliated with McCune Auto&nbsp;Repair.</span>
+      <a href="#preview-note">Why I built&nbsp;this</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="McCune Auto Repair home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">McCune Auto Repair</span>
+          <span class="brand-sub">Youngwood, PA · Est. 1970</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#hours">Hours &amp; Shop</a>
+        <a href="#preview-note">Preview Note</a>
+      </nav>
+
+      <a class="header-cta" href="tel:+17249253170" aria-label="Call McCune Auto Repair at 724-925-3170">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" fill="currentColor"/>
+        </svg>
+        <span class="cta-short">Call</span>
+        <span class="cta-full">(724) 925-3170</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div>
+          <div class="status-row">
+            <span id="live-status" class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="live-status-text">Call for Appointment</span>
+            </span>
+            <span class="badge-pill">PA State Inspection &amp; Emissions</span>
+          </div>
+
+          <h1>Trusted <span>European &amp; Local</span> Auto Repair Since&nbsp;1970</h1>
+          <p class="hero-lead">
+            Independent, honest mechanical repair right in Youngwood, PA—known across Westmoreland County for Volkswagen, Audi, BMW, foreign makes, and Pennsylvania State&nbsp;Inspections.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+17249253170">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" fill="currentColor"/>
+              </svg>
+              Call for Appointment: (724) 925-3170
+            </a>
+            <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=McCune+Auto+Repair+109+E+Hillis+St+Youngwood+PA+15697" target="_blank" rel="noopener noreferrer">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor"/>
+              </svg>
+              Get Directions
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="McCune Auto Repair highlights">
+            <div class="stat-item">
+              <span class="stat-val">55+ Yrs</span>
+              <span class="stat-lbl">Established 1970</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">4.2★</span>
+              <span class="stat-lbl">Google Rated</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">PA</span>
+              <span class="stat-lbl">Inspection Station</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="shop-card" aria-label="Specialties and shop details">
+          <div class="shop-card-head">
+            <span class="shop-card-title">Shop Specialties</span>
+            <span class="shop-card-sub">By Appointment</span>
+          </div>
+
+          <div class="makes-row" aria-label="Supported makes">
+            <span class="make-chip">Volkswagen</span>
+            <span class="make-chip">Audi</span>
+            <span class="make-chip">BMW</span>
+            <span class="make-chip">Foreign</span>
+            <span class="make-chip">Domestic</span>
+          </div>
+
+          <div class="visit-meta">
+            <div class="visit-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor"/>
+              </svg>
+              <div>
+                <strong>109 E Hillis St</strong><br />
+                Youngwood, PA 15697
+              </div>
+            </div>
+            <div class="visit-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <strong id="today-hours-label">Shop Hours</strong><br />
+                <span id="today-hours-value" style="font-variant-numeric:tabular-nums;">Mon – Sat · Call ahead to book</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-eyebrow">What We Work On</div>
+        <h2 class="section-title">Honest Service Without Dealership&nbsp;Markups</h2>
+        <p class="section-sub">
+          Whether your Volkswagen needs European diagnostics, your daily driver is due for annual PA State Inspection, or you want a trusted hometown mechanic who shoots straight—call the&nbsp;shop.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-tag">Core Specialty</span>
+            <h3>European &amp; Foreign Auto&nbsp;Repair</h3>
+            <p>
+              Decades of hands-on experience servicing Volkswagen, Audi, BMW, and foreign imports—offering knowledgeable local care without driving into Pittsburgh or paying dealership&nbsp;rates.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag amber">Official Station</span>
+            <h3>PA State Inspection &amp;&nbsp;Emissions</h3>
+            <p>
+              Annual Pennsylvania safety inspections and Westmoreland County emissions testing—plus honest guidance on anything needed to keep your vehicle safe and road-legal.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Diagnostics &amp; Mechanical</span>
+            <h3>Engine, Brakes &amp;&nbsp;Suspension</h3>
+            <p>
+              Check-engine diagnostics, brake pads and rotors, suspension and steering work, cooling systems, and electrical troubleshooting across foreign and domestic&nbsp;vehicles.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag amber">Preventive Care</span>
+            <h3>Scheduled Maintenance &amp;&nbsp;Tune-Ups</h3>
+            <p>
+              Oil and filter service, fluid flushes, timing maintenance, batteries, and seasonal prep designed to keep high-mileage vehicles running reliably for&nbsp;years.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Shop Location -->
+    <section id="hours" class="section section-alt">
+      <div class="container">
+        <div class="section-eyebrow">Youngwood Shop</div>
+        <h2 class="section-title">Hours, Directions &amp;&nbsp;Appointments</h2>
+        <p class="section-sub">
+          Located right off Route 119 on East Hillis Street in Youngwood, just 5 miles south of downtown Greensburg. Because hours can vary with shop workload, please call ahead for an&nbsp;appointment.
+        </p>
+
+        <div class="split-grid">
+          <div class="panel">
+            <h3>Listed Shop Hours</h3>
+            <ul class="hours-list" id="hours-list">
+              <li class="hours-row" data-day="1"><span class="day">Monday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="2"><span class="day">Tuesday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="3"><span class="day">Wednesday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="4"><span class="day">Thursday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="5"><span class="day">Friday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="6"><span class="day">Saturday</span><span class="time">9:00 AM – 6:00 PM</span></li>
+              <li class="hours-row" data-day="0"><span class="day">Sunday</span><span class="time">Closed</span></li>
+            </ul>
+            <p class="hours-note">
+              Hours sourced from Google Maps; shop hours may vary—call (724) 925-3170 to confirm availability and book your&nbsp;drop-off.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Contact the Shop</h3>
+            <div class="info-stack">
+              <div class="info-block">
+                <div class="info-label">Shop Phone (Appointments)</div>
+                <div class="info-value"><a href="tel:+17249253170" style="text-decoration:none;color:var(--steel);">(724) 925-3170</a></div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Address</div>
+                <div class="info-value">109 E Hillis St, Youngwood, PA 15697</div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Quick Links</div>
+                <div class="social-row">
+                  <a class="btn-light" href="https://www.google.com/maps/search/?api=1&query=McCune+Auto+Repair+109+E+Hillis+St+Youngwood+PA+15697" target="_blank" rel="noopener noreferrer">Directions</a>
+                  <a class="btn-light" href="https://www.facebook.com/p/McCune-Auto-Repair-100038893676311/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Concept Preview Comparison -->
+    <section id="preview-note" class="section">
+      <div class="container">
+        <div class="compare-box">
+          <span class="compare-badge">Note for Tim &amp; the McCune Auto Repair&nbsp;Team</span>
+          <h2>Why I Built This Unofficial&nbsp;Preview</h2>
+          <p>
+            Hi from a neighbor up the road in Greensburg — right now, when local drivers search for European auto repair or PA inspection and tap “Website” on your Google listing, <strong>mccuneautorepair.com</strong> spins for 15 seconds and hits a dead browser error (<code>ERR_NAME_NOT_RESOLVED</code>). I put this simple 1-page preview together so you can see how clean and fast a replacement looks on a&nbsp;phone.
+          </p>
+
+          <div class="compare-grid">
+            <div class="compare-col">
+              <h3>What Drivers See Today</h3>
+              <ul>
+                <li>Google Maps website link fails completely with a dead-domain&nbsp;error</li>
+                <li>New drivers may assume the shop is closed before ever&nbsp;calling</li>
+                <li>No mobile page highlighting your VW/Audi/BMW &amp; PA inspection&nbsp;work</li>
+              </ul>
+            </div>
+            <div class="compare-col after">
+              <h3>What This Refresh Gives You</h3>
+              <ul>
+                <li>Fast HTTPS 1-page site linked cleanly on your Google Business&nbsp;Profile</li>
+                <li>One-tap Call &amp; Directions pinned to the bottom of every&nbsp;phone</li>
+                <li>Flat $399 setup (or $199 just to clean up your domain/Google listing) — zero monthly&nbsp;bloat</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="compare-foot">
+            <span>Unofficial Concept Preview by <strong>Daniel Lyon</strong> · Greensburg,&nbsp;PA</span>
+            <span>Interested or want to tweak your services/hours? <a href="mailto:me@daniellyon.org">me@daniellyon.org</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Unofficial Concept Preview prepared by Daniel Lyon (Greensburg, PA · <a href="mailto:me@daniellyon.org">me@daniellyon.org</a>). All business details shown are publicly available information for McCune Auto Repair, 109 E Hillis St, Youngwood, PA&nbsp;15697.
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Action Bar -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="m-call" href="tel:+17249253170">Call (724) 925-3170</a>
+    <a class="m-map" href="https://www.google.com/maps/search/?api=1&query=McCune+Auto+Repair+109+E+Hillis+St+Youngwood+PA+15697" target="_blank" rel="noopener noreferrer">Directions</a>
+  </div>
+
+  <script>
+    (function () {
+      const SCHEDULE = {
+        0: { closed: true, text: 'Closed (Opens Mon 9:00 AM)', name: 'Sunday' },
+        1: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Monday' },
+        2: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Tuesday' },
+        3: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Wednesday' },
+        4: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Thursday' },
+        5: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Friday' },
+        6: { open: 9 * 60, close: 18 * 60, text: '9:00 AM – 6:00 PM (Call Ahead)', name: 'Saturday' }
+      };
+
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short',
+        hour: 'numeric',
+        minute: 'numeric',
+        hour12: false
+      }).formatToParts(now);
+
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      const dayIdx = dayMap[map.weekday] ?? now.getDay();
+      const mins = (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10);
+      const today = SCHEDULE[dayIdx];
+
+      function nextOpenDay(startIdx) {
+        for (let offset = 1; offset <= 7; offset++) {
+          const candidate = SCHEDULE[(startIdx + offset) % 7];
+          if (!candidate.closed) return candidate;
+        }
+        return SCHEDULE[1];
+      }
+
+      function fmtTime(totalMins) {
+        const h24 = Math.floor(totalMins / 60);
+        const m = totalMins % 60;
+        const suffix = h24 >= 12 ? 'PM' : 'AM';
+        const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+        return m === 0 ? `${h12} ${suffix}` : `${h12}:${String(m).padStart(2, '0')} ${suffix}`;
+      }
+
+      const row = document.querySelector(`.hours-row[data-day="${dayIdx}"]`);
+      if (row) row.classList.add('today');
+
+      const labelEl = document.getElementById('today-hours-label');
+      const valEl = document.getElementById('today-hours-value');
+      if (labelEl && valEl && today) {
+        labelEl.textContent = `Today (${today.name})`;
+        valEl.textContent = today.text;
+      }
+
+      const pill = document.getElementById('live-status');
+      const pillText = document.getElementById('live-status-text');
+      if (pill && pillText && today) {
+        if (!today.closed && mins >= today.open && mins < today.close) {
+          pillText.textContent = `Open Now · Until ${fmtTime(today.close)}`;
+        } else if (!today.closed && mins < today.open) {
+          pill.classList.add('closed');
+          pillText.textContent = `Opens Today at ${fmtTime(today.open)}`;
+        } else {
+          const next = nextOpenDay(dayIdx);
+          pill.classList.add('closed');
+          pillText.textContent = `Closed · Opens ${next.name} at ${fmtTime(next.open)}`;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

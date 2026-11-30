@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fortune Cookie — Greensburg, PA | Unofficial Concept Preview</title>
+  <meta name="description" content="Unofficial mobile-first website concept preview for Fortune Cookie Chinese Restaurant, 400 E Pittsburgh St Suite 2, Greensburg, PA. Szechuan, Hunan, Cantonese & Mandarin takeout and delivery." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --rice: #FDFBF6;
+      --rice-deep: #F3EDE1;
+      --surface: #FFFFFF;
+      --jade: #14221C;
+      --jade-mid: #1C3128;
+      --vermilion: #C93326;
+      --vermilion-dark: #A6261B;
+      --ginger: #DF9E2E;
+      --ginger-soft: #FEF5E3;
+      --ink: #1A211D;
+      --ink-soft: #4A5750;
+      --ink-muted: #6C7871;
+      --line: rgba(20, 34, 28, 0.11);
+      --line-dark: rgba(255, 255, 255, 0.13);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-sm: 0 2px 12px rgba(20, 34, 28, 0.05);
+      --shadow-md: 0 14px 34px rgba(20, 34, 28, 0.10);
+      --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: var(--rice);
+      line-height: 1.56;
+      padding-bottom: 84px;
+    }
+
+    p, li {
+      text-wrap: pretty;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Honesty Doctrine Banner */
+    .preview-ribbon {
+      background: #0E1713;
+      color: #E5ECE8;
+      border-bottom: 2px solid var(--ginger);
+      font-size: 0.78rem;
+      line-height: 1.38;
+    }
+
+    .preview-ribbon-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 14px;
+      padding: 9px 18px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .preview-ribbon strong {
+      color: #F6CB72;
+      font-weight: 700;
+    }
+
+    .preview-ribbon a {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(253, 251, 246, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 62px;
+      padding: 8px 18px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--vermilion);
+      border: 1.5px solid rgba(223, 158, 46, 0.75);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #FFF7E6;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.24rem;
+      letter-spacing: -0.01em;
+      color: var(--jade);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--vermilion);
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--vermilion);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(201, 51, 38, 0.25);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .header-cta:hover {
+      background: var(--vermilion-dark);
+      transform: translateY(-1px);
+    }
+
+    .header-cta .cta-full {
+      display: none;
+    }
+
+    .header-cta .cta-short {
+      display: inline;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(223, 158, 46, 0.20), transparent 44%),
+        radial-gradient(circle at 12% 88%, rgba(201, 51, 38, 0.22), transparent 44%),
+        linear-gradient(155deg, #111D17 0%, #192C23 56%, #121F19 100%);
+      color: #FFFFFF;
+      border-bottom: 4px solid var(--vermilion);
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 32px 18px 36px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hero-inner > *,
+    .split-grid > *,
+    .cards-grid > *,
+    .compare-grid > * {
+      min-width: 0;
+    }
+
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      margin-bottom: 14px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(34, 152, 92, 0.24);
+      color: #8CF0B9;
+      border: 1px solid rgba(140, 240, 185, 0.34);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .status-pill.closed {
+      background: rgba(223, 158, 46, 0.18);
+      color: #FBD382;
+      border-color: rgba(251, 211, 130, 0.34);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #E7EFEA;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.05rem, 8.2vw, 3.65rem);
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #F6C55F;
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      font-size: 0.99rem;
+      color: #D2DFD8;
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 50px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: var(--vermilion);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(201, 51, 38, 0.34);
+    }
+
+    .btn-primary:hover {
+      background: var(--vermilion-dark);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.09);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stat-val {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.5rem;
+      line-height: 1;
+      color: #F6C55F;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-lbl {
+      font-size: 0.74rem;
+      color: #BCCBC3;
+      font-weight: 500;
+    }
+
+    /* Delivery & Order Card inside Hero */
+    .order-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(246, 197, 95, 0.30);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      backdrop-filter: blur(8px);
+    }
+
+    .order-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .order-card-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.24rem;
+      color: #F6C55F;
+      white-space: nowrap;
+    }
+
+    .order-card-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(201, 51, 38, 0.28);
+      color: #FFD2CD;
+      border: 1px solid rgba(255, 210, 205, 0.25);
+      white-space: nowrap;
+    }
+
+    .delivery-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .d-pill {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .d-pill .amt {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.45rem;
+      color: #FFFFFF;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .d-pill .lbl {
+      font-size: 0.75rem;
+      color: #C7D7CE;
+      font-weight: 600;
+    }
+
+    .visit-meta {
+      display: grid;
+      gap: 10px;
+      font-size: 0.89rem;
+      color: #E7EFEA;
+    }
+
+    .visit-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .visit-row svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: #F6C55F;
+    }
+
+    /* Sections */
+    .section {
+      padding: 46px 0;
+    }
+
+    .section-alt {
+      background: var(--rice-deep);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--vermilion);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.85rem, 6.4vw, 2.65rem);
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      color: var(--jade);
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      margin: 0 0 24px;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      max-width: 62ch;
+    }
+
+    /* Menu Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--ginger-soft);
+      color: #8A5C0C;
+    }
+
+    .card-tag.red {
+      background: #FCEAE8;
+      color: var(--vermilion-dark);
+    }
+
+    .card h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.38rem;
+      line-height: 1.12;
+      color: var(--jade);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+    }
+
+    .menu-banner {
+      margin-top: 20px;
+      background: var(--surface);
+      border: 1.5px solid rgba(201, 51, 38, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-banner strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--jade);
+      margin-bottom: 2px;
+    }
+
+    .menu-banner span {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+    }
+
+    /* Hours & Location */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.45rem;
+      margin-bottom: 14px;
+      color: var(--jade);
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .hours-row {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      align-items: center;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hours-row .day {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hours-row .time {
+      text-align: right;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .hours-row.today {
+      background: var(--ginger-soft);
+      box-shadow: inset 0 0 0 1px rgba(223, 158, 46, 0.45);
+    }
+
+    .hours-row.today .day::after {
+      content: " · Today";
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--vermilion);
+      text-transform: uppercase;
+    }
+
+    .hours-row.today .time {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .hours-note {
+      margin: 14px 0 0;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .info-stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .info-block {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--rice);
+      border: 1px solid var(--line);
+    }
+
+    .info-label {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .social-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.87rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-light:hover {
+      border-color: var(--vermilion);
+      background: #FFF9F8;
+    }
+
+    /* Before & After Preview Note */
+    .compare-box {
+      background: var(--jade);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(223, 158, 46, 0.36);
+    }
+
+    .compare-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #F6C55F;
+      margin-bottom: 6px;
+    }
+
+    .compare-box h2 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.75rem, 6vw, 2.3rem);
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .compare-box > p {
+      margin: 0 0 18px;
+      color: #CEE0D6;
+      font-size: 0.94rem;
+      max-width: 66ch;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .compare-col {
+      border-radius: 12px;
+      padding: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .compare-col.after {
+      background: rgba(34, 152, 92, 0.18);
+      border-color: rgba(140, 240, 185, 0.34);
+    }
+
+    .compare-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      margin-bottom: 8px;
+      color: #F6ABA4;
+    }
+
+    .compare-col.after h3 {
+      color: #8CF0B9;
+    }
+
+    .compare-col ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 0.88rem;
+      color: #E2ECE7;
+    }
+
+    .compare-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line-dark);
+      font-size: 0.85rem;
+      color: #C7D7CE;
+    }
+
+    .compare-foot a {
+      color: #F6C55F;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 28px 0 36px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* Sticky Mobile Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 8px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(20, 34, 28, 0.97);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(246, 197, 95, 0.25);
+    }
+
+    .mobile-bar a {
+      min-height: 46px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mobile-bar .m-call {
+      background: var(--vermilion);
+      color: #FFFFFF;
+    }
+
+    .mobile-bar .m-menu {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    @media (max-width: 360px) {
+      .container,
+      .hero-inner,
+      .preview-ribbon-inner {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+
+      .header-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+
+      .brand-mark {
+        width: 30px;
+        height: 30px;
+        font-size: 0.88rem;
+      }
+
+      .brand-name {
+        font-size: 0.96rem;
+      }
+
+      .brand-sub {
+        font-size: 0.6rem;
+      }
+
+      .header-cta {
+        padding: 7px 9px;
+        font-size: 0.75rem;
+      }
+
+      .btn {
+        font-size: 0.87rem;
+        padding: 11px 12px;
+      }
+
+      .hours-row {
+        grid-template-columns: 92px 1fr;
+        font-size: 0.84rem;
+        padding: 8px 10px;
+      }
+
+      .mobile-bar {
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+        gap: 6px;
+      }
+
+      .mobile-bar a {
+        font-size: 0.8rem;
+        padding: 0 8px;
+      }
+    }
+
+    @media (min-width: 720px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .mobile-bar {
+        display: none;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .brand-name {
+        font-size: 1.36rem;
+      }
+
+      .header-cta .cta-full {
+        display: inline;
+      }
+
+      .header-cta .cta-short {
+        display: none;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1.18fr 0.92fr;
+        align-items: center;
+        padding: 54px 18px 58px;
+        gap: 34px;
+      }
+
+      .hero-actions {
+        grid-template-columns: auto auto;
+        justify-content: start;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .split-grid,
+      .compare-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Explicit Honesty Doctrine Banner -->
+  <div class="preview-ribbon" role="note" aria-label="Unofficial concept preview notice">
+    <div class="preview-ribbon-inner">
+      <span><strong>Unofficial Concept Preview</strong> · Built by Daniel&nbsp;Lyon (Greensburg,&nbsp;PA). Not affiliated with Fortune&nbsp;Cookie.</span>
+      <a href="#preview-note">Why I built&nbsp;this</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Fortune Cookie home">
+        <span class="brand-mark" aria-hidden="true">幸</span>
+        <span class="brand-text">
+          <span class="brand-name">Fortune Cookie</span>
+          <span class="brand-sub">Greensburg, PA · Chinese Take-Out</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#menu">Menu &amp; Styles</a>
+        <a href="#hours">Hours &amp; Delivery</a>
+        <a href="#preview-note">Preview Note</a>
+      </nav>
+
+      <a class="header-cta" href="tel:+17248325887" aria-label="Call Fortune Cookie at 724-832-5887">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" fill="currentColor"/>
+        </svg>
+        <span class="cta-short">Call Now</span>
+        <span class="cta-full">(724) 832-5887</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="status-row">
+            <span id="live-status" class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="live-status-text">Open 6 Days · Tue–Sun</span>
+            </span>
+            <span class="rating-pill">4.7★ on Google · 270 Reviews</span>
+          </div>
+
+          <h1>Fresh Hot <span>Chinese Take-Out</span> &amp; Local&nbsp;Delivery</h1>
+          <p class="hero-lead">
+            Szechuan, Hunan, Cantonese &amp; Mandarin favorites cooked to order right in the Greensburg Shopping Center on East Pittsburgh Street. Order pick-up or local delivery in one&nbsp;tap.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+17248325887">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" fill="currentColor"/>
+              </svg>
+              Call to Order: (724) 832-5887
+            </a>
+            <a class="btn btn-secondary" href="https://www.fortunecookieonline.net/menu.pdf" target="_blank" rel="noopener noreferrer">
+              View Full Menu (PDF)
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Fortune Cookie highlights">
+            <div class="stat-item">
+              <span class="stat-val">4.7★</span>
+              <span class="stat-lbl">270 Google Reviews</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">6 Days</span>
+              <span class="stat-lbl">Open Tue – Sun</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-val">Yes!</span>
+              <span class="stat-lbl">Local Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="order-card" aria-label="Delivery minimums and location">
+          <div class="order-card-head">
+            <span class="order-card-title">Yes! We Deliver</span>
+            <span class="order-card-badge">Greensburg Area</span>
+          </div>
+
+          <div class="delivery-pills">
+            <div class="d-pill">
+              <span class="amt">$8 Min.</span>
+              <span class="lbl">Lunch Delivery*</span>
+            </div>
+            <div class="d-pill">
+              <span class="amt">$12 Min.</span>
+              <span class="lbl">Dinner Delivery*</span>
+            </div>
+          </div>
+
+          <div class="visit-meta">
+            <div class="visit-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor"/>
+              </svg>
+              <div>
+                <strong>400 E Pittsburgh St, Suite 2</strong><br />
+                Greensburg Shopping Center · 15601
+              </div>
+            </div>
+            <div class="visit-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <strong id="today-hours-label">Today’s Hours</strong><br />
+                <span id="today-hours-value" style="font-variant-numeric:tabular-nums;">See 6-day schedule below</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-eyebrow">Four Regional Kitchen Styles</div>
+        <h2 class="section-title">Szechuan, Hunan, Cantonese &amp;&nbsp;Mandarin</h2>
+        <p class="section-sub">
+          Generous portions, piping-hot takeout, and Greensburg’s favorite lunch &amp; dinner combination platters—made fresh when you&nbsp;call.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-tag red">Most Popular</span>
+            <h3>Combination Platters</h3>
+            <p>
+              Hearty lunch and dinner combo plates served with Pork Fried Rice and an egg roll—packed hot for quick Greensburg carry-out or&nbsp;delivery.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Bold &amp; Spicy</span>
+            <h3>Szechuan &amp; Hunan Favorites</h3>
+            <p>
+              Wok-fired Kung Pao, General Tso’s, Sesame Chicken, Hunan Beef, and Garlic Sauce dishes—ask for mild, medium, or extra&nbsp;spicy.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Noodles &amp; Rice</span>
+            <h3>Lo Mein, Chow Mein &amp; Fried&nbsp;Rice</h3>
+            <p>
+              Savory house-special fried rice, soft Lo Mein noodles, and classic Cantonese &amp; Mandarin stir-fries for solo lunches or family&nbsp;dinners.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag red">Appetizers &amp; Soups</span>
+            <h3>Starters, Dumplings &amp;&nbsp;Soups</h3>
+            <p>
+              Crispy egg rolls, crab rangoons, steamed or pan-fried dumplings, plus Wonton, Egg Drop, and Hot &amp; Sour soup ready to round out your&nbsp;order.
+            </p>
+          </article>
+        </div>
+
+        <div class="menu-banner">
+          <div>
+            <strong>Ready to browse every item?</strong>
+            <span>Tap to open Fortune Cookie’s full menu PDF or call straight in for today’s current prices &amp; lunch&nbsp;specials.</span>
+          </div>
+          <a class="btn btn-primary" href="https://www.fortunecookieonline.net/menu.pdf" target="_blank" rel="noopener noreferrer" style="min-height:46px;">
+            Open Full Menu (PDF)
+          </a>
+        </div>
+
+        <p style="margin:12px 0 0; font-size:0.8rem; color:var(--ink-muted);">
+          *Delivery minimums ($8 lunch / $12 dinner) reflect Fortune Cookie’s current listed website; call (724) 832-5887 to confirm current delivery minimums and menu&nbsp;pricing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Hours & Location -->
+    <section id="hours" class="section section-alt">
+      <div class="container">
+        <div class="section-eyebrow">Hours &amp; Pick-Up</div>
+        <h2 class="section-title">Open 6 Days in Downtown&nbsp;Greensburg</h2>
+        <p class="section-sub">
+          Located right in the Greensburg Shopping Center with quick storefront pick-up and evening delivery until 10:00 PM (11:00 PM Friday &amp;&nbsp;Saturday).
+        </p>
+
+        <div class="split-grid">
+          <div class="panel">
+            <h3>Weekly Hours</h3>
+            <ul class="hours-list" id="hours-list">
+              <li class="hours-row" data-day="1"><span class="day">Monday</span><span class="time">Closed</span></li>
+              <li class="hours-row" data-day="2"><span class="day">Tuesday</span><span class="time">10:30 AM – 10:00 PM</span></li>
+              <li class="hours-row" data-day="3"><span class="day">Wednesday</span><span class="time">10:30 AM – 10:00 PM</span></li>
+              <li class="hours-row" data-day="4"><span class="day">Thursday</span><span class="time">10:30 AM – 10:00 PM</span></li>
+              <li class="hours-row" data-day="5"><span class="day">Friday</span><span class="time">10:30 AM – 11:00 PM</span></li>
+              <li class="hours-row" data-day="6"><span class="day">Saturday</span><span class="time">10:30 AM – 11:00 PM</span></li>
+              <li class="hours-row" data-day="0"><span class="day">Sunday</span><span class="time">11:30 AM – 10:00 PM</span></li>
+            </ul>
+            <p class="hours-note">
+              Closed Mondays. Hours verified from Google Maps and Fortune Cookie’s current&nbsp;site.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Order &amp; Directions</h3>
+            <div class="info-stack">
+              <div class="info-block">
+                <div class="info-label">Phone Orders &amp; Delivery</div>
+                <div class="info-value"><a href="tel:+17248325887" style="text-decoration:none;color:var(--vermilion);">(724) 832-5887</a></div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Pick-Up Address</div>
+                <div class="info-value">400 E Pittsburgh St, Suite 2, Greensburg, PA 15601</div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Quick Links</div>
+                <div class="social-row">
+                  <a class="btn-light" href="https://www.google.com/maps/search/?api=1&query=Fortune+Cookie+400+E+Pittsburgh+St+Suite+2+Greensburg+PA+15601" target="_blank" rel="noopener noreferrer">Directions</a>
+                  <a class="btn-light" href="https://m.facebook.com/pages/Fortune-Cookie/120316681318139" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Concept Preview Comparison -->
+    <section id="preview-note" class="section">
+      <div class="container">
+        <div class="compare-box">
+          <span class="compare-badge">Note for the Fortune Cookie&nbsp;Team</span>
+          <h2>Why I Built This Unofficial&nbsp;Preview</h2>
+          <p>
+            Hi from a Greensburg neighbor — right now, when hungry locals tap “Website” on your 4.7★ Google listing, <strong>fortunecookieonline.net</strong> shrinks a 1001px desktop layout down to microscopic text on phones, leaves the bottom half of the screen blank, and bakes your phone number into an unclickable image next to a fax&nbsp;number.
+          </p>
+
+          <div class="compare-grid">
+            <div class="compare-col">
+              <h3>What Customers See Today</h3>
+              <ul>
+                <li>Non-mobile 2021 desktop layout requires pinching &amp; zooming on&nbsp;phones</li>
+                <li>Phone number is inside a graphic — tapping it does not dial the&nbsp;store</li>
+                <li>Bottom half of iPhone screens renders as empty blue&nbsp;wallpaper</li>
+              </ul>
+            </div>
+            <div class="compare-col after">
+              <h3>What This Refresh Gives You</h3>
+              <ul>
+                <li>True mobile-first layout with big tap-to-call buttons right at the&nbsp;top</li>
+                <li>Live Open/Closed status, delivery minimums, and instant Menu&nbsp;access</li>
+                <li>Optional searchable mobile web menu with your current prices — flat $399, zero monthly&nbsp;fees</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="compare-foot">
+            <span>Unofficial Concept Preview by <strong>Daniel Lyon</strong> · Greensburg,&nbsp;PA</span>
+            <span>Want to upgrade your site (flat $399)? <a href="mailto:me@daniellyon.org">me@daniellyon.org</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Unofficial Concept Preview prepared by Daniel Lyon (Greensburg, PA · <a href="mailto:me@daniellyon.org">me@daniellyon.org</a>). All business details shown are publicly available information for Fortune Cookie, 400 E Pittsburgh St Suite 2, Greensburg, PA&nbsp;15601.
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Action Bar -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="m-call" href="tel:+17248325887">Call (724) 832-5887</a>
+    <a class="m-menu" href="https://www.fortunecookieonline.net/menu.pdf" target="_blank" rel="noopener noreferrer">Full Menu</a>
+  </div>
+
+  <script>
+    (function () {
+      const SCHEDULE = {
+        0: { open: 11 * 60 + 30, close: 22 * 60, text: '11:30 AM – 10:00 PM', name: 'Sunday' },
+        1: { closed: true, text: 'Closed (Opens Tue 10:30 AM)', name: 'Monday' },
+        2: { open: 10 * 60 + 30, close: 22 * 60, text: '10:30 AM – 10:00 PM', name: 'Tuesday' },
+        3: { open: 10 * 60 + 30, close: 22 * 60, text: '10:30 AM – 10:00 PM', name: 'Wednesday' },
+        4: { open: 10 * 60 + 30, close: 22 * 60, text: '10:30 AM – 10:00 PM', name: 'Thursday' },
+        5: { open: 10 * 60 + 30, close: 23 * 60, text: '10:30 AM – 11:00 PM', name: 'Friday' },
+        6: { open: 10 * 60 + 30, close: 23 * 60, text: '10:30 AM – 11:00 PM', name: 'Saturday' }
+      };
+
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short',
+        hour: 'numeric',
+        minute: 'numeric',
+        hour12: false
+      }).formatToParts(now);
+
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      const dayIdx = dayMap[map.weekday] ?? now.getDay();
+      const mins = (parseInt(map.hour, 10) % 24) * 60 + parseInt(map.minute, 10);
+      const today = SCHEDULE[dayIdx];
+
+      function nextOpenDay(startIdx) {
+        for (let offset = 1; offset <= 7; offset++) {
+          const candidate = SCHEDULE[(startIdx + offset) % 7];
+          if (!candidate.closed) return candidate;
+        }
+        return SCHEDULE[2];
+      }
+
+      function fmtTime(totalMins) {
+        const h24 = Math.floor(totalMins / 60);
+        const m = totalMins % 60;
+        const suffix = h24 >= 12 ? 'PM' : 'AM';
+        const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+        return m === 0 ? `${h12} ${suffix}` : `${h12}:${String(m).padStart(2, '0')} ${suffix}`;
+      }
+
+      const row = document.querySelector(`.hours-row[data-day="${dayIdx}"]`);
+      if (row) row.classList.add('today');
+
+      const labelEl = document.getElementById('today-hours-label');
+      const valEl = document.getElementById('today-hours-value');
+      if (labelEl && valEl && today) {
+        labelEl.textContent = `Today (${today.name})`;
+        valEl.textContent = today.text;
+      }
+
+      const pill = document.getElementById('live-status');
+      const pillText = document.getElementById('live-status-text');
+      if (pill && pillText && today) {
+        if (!today.closed && mins >= today.open && mins < today.close) {
+          pillText.textContent = `Open Now · Until ${fmtTime(today.close)}`;
+        } else if (!today.closed && mins < today.open) {
+          pill.classList.add('closed');
+          pillText.textContent = `Opens Today at ${fmtTime(today.open)}`;
+        } else {
+          const next = nextOpenDay(dayIdx);
+          pill.classList.add('closed');
+          pillText.textContent = `Closed · Opens ${next.name} at ${fmtTime(next.open)}`;
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
